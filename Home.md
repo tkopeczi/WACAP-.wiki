@@ -1,4 +1,4 @@
-![WACAP Poster](https://zenodo.org/record/15832309/files/WACWP.png?download=1)
+![WACAP Poster](https://raw.githubusercontent.com/tkopeczi/WACAP/main/WACWP.png)
 
 # Wine Appearance & Consumer Alignment Project (WACAP) - Wiki
 
