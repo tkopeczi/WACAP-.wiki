@@ -1,3 +1,5 @@
+![WACAP Poster](https://zenodo.org/record/15832309/files/WACWP.png?download=1)
+
 # Wine Appearance & Consumer Alignment Project (WACAP) - Wiki
 
 This wiki serves as the working documentation hub for the Wine Appearance & Consumer Alignment Project (WACAP).
