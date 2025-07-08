@@ -1,4 +1,4 @@
-![WACAP Poster](https://raw.githubusercontent.com/tkopeczi/WACAP/main/WACWP.png)
+![WACAP Poster](https://raw.githubusercontent.com/tkopeczi/WACAP-/main/WACWP.png)
 
 # Wine Appearance & Consumer Alignment Project (WACAP) - Wiki
 
